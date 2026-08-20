@@ -1,0 +1,507 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D2E264A54C0EDE180F0021A /* MagicClean.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA49D63E83041C6638FDAEBE /* MagicClean.swift */; };
+		1A324203FF74D47A1CA2CA90 /* MagicCleanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06C0C002309EA84DCC579AAB /* MagicCleanTests.swift */; };
+		2252918A63FA7135B4875EAC /* NotionMarkdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31411FCAE8F5C96CB059D604 /* NotionMarkdown.swift */; };
+		2EFE4E02C1EDA82536913F0A /* TokenSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C3737EA2ACE98EBF5FA9980 /* TokenSetupView.swift */; };
+		48A6FA2E3123127B998DE4F6 /* NotionMarkdownTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE905AEA07E781C950641900 /* NotionMarkdownTests.swift */; };
+		683E97461D4C032C3DCDD25F /* GlowCaretTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88B199D023AA7AF62C45D629 /* GlowCaretTextView.swift */; };
+		69DF5DF4C64108D37EAA8A2B /* SyntaxStylerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12C8A5A30FE7BA8026321294 /* SyntaxStylerTests.swift */; };
+		6C42A990CA83FDBF12D188A0 /* POSAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 623720F9BC1B489954AF3DC3 /* POSAnalyzer.swift */; };
+		6F4CB32A5F2CFEE4CE4E2686 /* NotionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D05EA6B89B6009A73914DFA /* NotionModels.swift */; };
+		76223F5EE2D9056DDB6CB4C5 /* SyntaxStyler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64675E2F1124A6DA44993E41 /* SyntaxStyler.swift */; };
+		840E842A812F043B1E9683BD /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 007E84F4A41773BD8CE5FB96 /* KeychainStore.swift */; };
+		8BCBA83F9CA68BB94AC365F3 /* NotionCleanWriterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D25F863532AA929A2214CC3 /* NotionCleanWriterApp.swift */; };
+		99CEACBD43A6A2715B1F33EA /* EditorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 063E2632BBD2418BFE19D704 /* EditorScreen.swift */; };
+		D5E0F8297A915D2E68E4A30E /* EditorTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFE92F47635DF59A0B182A5E /* EditorTheme.swift */; };
+		D8957D4E9E3B631462825347 /* PageListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CE06438446A9A15EF02771B /* PageListView.swift */; };
+		D974B0AE41B8A8452426E724 /* HighlightingTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7B3572F08261B98414EF8F2 /* HighlightingTextView.swift */; };
+		FF01B3FD79B81E9F3D4D391A /* NotionClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3B610699F2F0B5041A53B8A /* NotionClient.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5E28ABC06742F8D38B237EB4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 318E9DB64BEC5E7094B77F18 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0E006B12FE7DDB7C2B5D80FD;
+			remoteInfo = NotionCleanWriter;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		007E84F4A41773BD8CE5FB96 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		063E2632BBD2418BFE19D704 /* EditorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorScreen.swift; sourceTree = "<group>"; };
+		06C0C002309EA84DCC579AAB /* MagicCleanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagicCleanTests.swift; sourceTree = "<group>"; };
+		12C8A5A30FE7BA8026321294 /* SyntaxStylerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyntaxStylerTests.swift; sourceTree = "<group>"; };
+		1CE06438446A9A15EF02771B /* PageListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageListView.swift; sourceTree = "<group>"; };
+		31411FCAE8F5C96CB059D604 /* NotionMarkdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotionMarkdown.swift; sourceTree = "<group>"; };
+		3D9DA4C944D93B22D8DAA91C /* NotionCleanWriter.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NotionCleanWriter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		623720F9BC1B489954AF3DC3 /* POSAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = POSAnalyzer.swift; sourceTree = "<group>"; };
+		64675E2F1124A6DA44993E41 /* SyntaxStyler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyntaxStyler.swift; sourceTree = "<group>"; };
+		6D05EA6B89B6009A73914DFA /* NotionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotionModels.swift; sourceTree = "<group>"; };
+		7C3737EA2ACE98EBF5FA9980 /* TokenSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenSetupView.swift; sourceTree = "<group>"; };
+		7D25F863532AA929A2214CC3 /* NotionCleanWriterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotionCleanWriterApp.swift; sourceTree = "<group>"; };
+		88B199D023AA7AF62C45D629 /* GlowCaretTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlowCaretTextView.swift; sourceTree = "<group>"; };
+		AFE92F47635DF59A0B182A5E /* EditorTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorTheme.swift; sourceTree = "<group>"; };
+		BFC85C513C1D26A6A1B61C45 /* NotionCleanWriterTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NotionCleanWriterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE905AEA07E781C950641900 /* NotionMarkdownTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotionMarkdownTests.swift; sourceTree = "<group>"; };
+		DA49D63E83041C6638FDAEBE /* MagicClean.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagicClean.swift; sourceTree = "<group>"; };
+		F3B610699F2F0B5041A53B8A /* NotionClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotionClient.swift; sourceTree = "<group>"; };
+		F7B3572F08261B98414EF8F2 /* HighlightingTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HighlightingTextView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		19C90B0378F4AABE8339A347 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6D05EA6B89B6009A73914DFA /* NotionModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2AD9A128C67308097AF61C69 = {
+			isa = PBXGroup;
+			children = (
+				A2D5003E45EFFDB787511AFA /* Sources */,
+				BBBB99CEA1594E544E821C8E /* Tests */,
+				34BB87C278A6001B59DDA689 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		34BB87C278A6001B59DDA689 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3D9DA4C944D93B22D8DAA91C /* NotionCleanWriter.app */,
+				BFC85C513C1D26A6A1B61C45 /* NotionCleanWriterTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		887E14CB0BD93D517F507604 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				007E84F4A41773BD8CE5FB96 /* KeychainStore.swift */,
+				DA49D63E83041C6638FDAEBE /* MagicClean.swift */,
+				F3B610699F2F0B5041A53B8A /* NotionClient.swift */,
+				31411FCAE8F5C96CB059D604 /* NotionMarkdown.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A2D5003E45EFFDB787511AFA /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F3E2885DB2F67F4A5C8BE428 /* App */,
+				C2EF0F6895A7E7973177FA0B /* Editor */,
+				19C90B0378F4AABE8339A347 /* Models */,
+				887E14CB0BD93D517F507604 /* Services */,
+				B8B36C85517F797DB542AABF /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		B8B36C85517F797DB542AABF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				063E2632BBD2418BFE19D704 /* EditorScreen.swift */,
+				1CE06438446A9A15EF02771B /* PageListView.swift */,
+				7C3737EA2ACE98EBF5FA9980 /* TokenSetupView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BBBB99CEA1594E544E821C8E /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				06C0C002309EA84DCC579AAB /* MagicCleanTests.swift */,
+				CE905AEA07E781C950641900 /* NotionMarkdownTests.swift */,
+				12C8A5A30FE7BA8026321294 /* SyntaxStylerTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		C2EF0F6895A7E7973177FA0B /* Editor */ = {
+			isa = PBXGroup;
+			children = (
+				AFE92F47635DF59A0B182A5E /* EditorTheme.swift */,
+				88B199D023AA7AF62C45D629 /* GlowCaretTextView.swift */,
+				F7B3572F08261B98414EF8F2 /* HighlightingTextView.swift */,
+				623720F9BC1B489954AF3DC3 /* POSAnalyzer.swift */,
+				64675E2F1124A6DA44993E41 /* SyntaxStyler.swift */,
+			);
+			path = Editor;
+			sourceTree = "<group>";
+		};
+		F3E2885DB2F67F4A5C8BE428 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7D25F863532AA929A2214CC3 /* NotionCleanWriterApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E006B12FE7DDB7C2B5D80FD /* NotionCleanWriter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 948E014ACC6B60C5AF1F7B7E /* Build configuration list for PBXNativeTarget "NotionCleanWriter" */;
+			buildPhases = (
+				C28E2611DDCEEA70D316B4DF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NotionCleanWriter;
+			packageProductDependencies = (
+			);
+			productName = NotionCleanWriter;
+			productReference = 3D9DA4C944D93B22D8DAA91C /* NotionCleanWriter.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8484FC30B50E6E0395DBBF44 /* NotionCleanWriterTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4C084B3CEA52FBB87CA3F7E /* Build configuration list for PBXNativeTarget "NotionCleanWriterTests" */;
+			buildPhases = (
+				6C4ED061EA182DB0A1712345 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F8FA769602A120CA0B9E9980 /* PBXTargetDependency */,
+			);
+			name = NotionCleanWriterTests;
+			packageProductDependencies = (
+			);
+			productName = NotionCleanWriterTests;
+			productReference = BFC85C513C1D26A6A1B61C45 /* NotionCleanWriterTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		318E9DB64BEC5E7094B77F18 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0E006B12FE7DDB7C2B5D80FD = {
+						DevelopmentTeam = "";
+					};
+					8484FC30B50E6E0395DBBF44 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = C05812AF483EECDD49B751CA /* Build configuration list for PBXProject "NotionCleanWriter" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2AD9A128C67308097AF61C69;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 34BB87C278A6001B59DDA689 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E006B12FE7DDB7C2B5D80FD /* NotionCleanWriter */,
+				8484FC30B50E6E0395DBBF44 /* NotionCleanWriterTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6C4ED061EA182DB0A1712345 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A324203FF74D47A1CA2CA90 /* MagicCleanTests.swift in Sources */,
+				48A6FA2E3123127B998DE4F6 /* NotionMarkdownTests.swift in Sources */,
+				69DF5DF4C64108D37EAA8A2B /* SyntaxStylerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C28E2611DDCEEA70D316B4DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99CEACBD43A6A2715B1F33EA /* EditorScreen.swift in Sources */,
+				D5E0F8297A915D2E68E4A30E /* EditorTheme.swift in Sources */,
+				683E97461D4C032C3DCDD25F /* GlowCaretTextView.swift in Sources */,
+				D974B0AE41B8A8452426E724 /* HighlightingTextView.swift in Sources */,
+				840E842A812F043B1E9683BD /* KeychainStore.swift in Sources */,
+				0D2E264A54C0EDE180F0021A /* MagicClean.swift in Sources */,
+				8BCBA83F9CA68BB94AC365F3 /* NotionCleanWriterApp.swift in Sources */,
+				FF01B3FD79B81E9F3D4D391A /* NotionClient.swift in Sources */,
+				2252918A63FA7135B4875EAC /* NotionMarkdown.swift in Sources */,
+				6F4CB32A5F2CFEE4CE4E2686 /* NotionModels.swift in Sources */,
+				6C42A990CA83FDBF12D188A0 /* POSAnalyzer.swift in Sources */,
+				D8957D4E9E3B631462825347 /* PageListView.swift in Sources */,
+				76223F5EE2D9056DDB6CB4C5 /* SyntaxStyler.swift in Sources */,
+				2EFE4E02C1EDA82536913F0A /* TokenSetupView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F8FA769602A120CA0B9E9980 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0E006B12FE7DDB7C2B5D80FD /* NotionCleanWriter */;
+			targetProxy = 5E28ABC06742F8D38B237EB4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05C3B5071C865AE573EAC15F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Clean Writer";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cleanwriter.notion;
+				PRODUCT_NAME = NotionCleanWriter;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0FE6881C921C0C167CE29A12 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Clean Writer";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cleanwriter.notion;
+				PRODUCT_NAME = NotionCleanWriter;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		517618F84703B800A5F4D864 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cleanwriter.notion.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NotionCleanWriter.app/NotionCleanWriter";
+			};
+			name = Debug;
+		};
+		53EF0A7CC9F3A1A6EB3B8A00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cleanwriter.notion.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NotionCleanWriter.app/NotionCleanWriter";
+			};
+			name = Release;
+		};
+		6445B9241AE0E32857BA3E27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F18D153D24E6ACD9378E090B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		948E014ACC6B60C5AF1F7B7E /* Build configuration list for PBXNativeTarget "NotionCleanWriter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05C3B5071C865AE573EAC15F /* Debug */,
+				0FE6881C921C0C167CE29A12 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C05812AF483EECDD49B751CA /* Build configuration list for PBXProject "NotionCleanWriter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F18D153D24E6ACD9378E090B /* Debug */,
+				6445B9241AE0E32857BA3E27 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F4C084B3CEA52FBB87CA3F7E /* Build configuration list for PBXNativeTarget "NotionCleanWriterTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				517618F84703B800A5F4D864 /* Debug */,
+				53EF0A7CC9F3A1A6EB3B8A00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 318E9DB64BEC5E7094B77F18 /* Project object */;
+}

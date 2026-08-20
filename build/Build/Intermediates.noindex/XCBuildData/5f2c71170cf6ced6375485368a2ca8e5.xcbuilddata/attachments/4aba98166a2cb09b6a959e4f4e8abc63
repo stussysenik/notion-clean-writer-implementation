@@ -1,0 +1,14 @@
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Views/EditorScreen.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Editor/EditorTheme.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Editor/GlowCaretTextView.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Editor/HighlightingTextView.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Services/KeychainStore.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Services/MagicClean.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/App/NotionCleanWriterApp.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Services/NotionClient.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Services/NotionMarkdown.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Models/NotionModels.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Editor/POSAnalyzer.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Views/PageListView.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Editor/SyntaxStyler.swift
+/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Views/TokenSetupView.swift

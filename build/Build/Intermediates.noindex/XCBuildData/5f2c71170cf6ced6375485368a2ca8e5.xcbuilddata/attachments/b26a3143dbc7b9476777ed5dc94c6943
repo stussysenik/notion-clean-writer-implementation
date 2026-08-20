@@ -1,0 +1,149 @@
+{
+  "" : {
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriter-primary.dia",
+    "emit-module-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriter-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriter-primary-emit-module.dia",
+    "pch" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriter-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriter-primary.swiftdeps"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/App/NotionCleanWriterApp.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriterApp.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriterApp.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriterApp.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriterApp.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriterApp.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriterApp.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriterApp.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionCleanWriterApp~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Editor/EditorTheme.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorTheme.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorTheme.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorTheme.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorTheme.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorTheme.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorTheme.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorTheme.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorTheme~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Editor/GlowCaretTextView.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/GlowCaretTextView.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/GlowCaretTextView.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/GlowCaretTextView.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/GlowCaretTextView.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/GlowCaretTextView.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/GlowCaretTextView.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/GlowCaretTextView.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/GlowCaretTextView~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Editor/HighlightingTextView.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/HighlightingTextView.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/HighlightingTextView.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/HighlightingTextView.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/HighlightingTextView.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/HighlightingTextView.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/HighlightingTextView.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/HighlightingTextView.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/HighlightingTextView~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Editor/POSAnalyzer.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/POSAnalyzer.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/POSAnalyzer.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/POSAnalyzer.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/POSAnalyzer.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/POSAnalyzer.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/POSAnalyzer.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/POSAnalyzer.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/POSAnalyzer~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Editor/SyntaxStyler.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/SyntaxStyler.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/SyntaxStyler.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/SyntaxStyler.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/SyntaxStyler.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/SyntaxStyler.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/SyntaxStyler.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/SyntaxStyler.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/SyntaxStyler~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Models/NotionModels.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionModels.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionModels.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionModels.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionModels.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionModels.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionModels.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionModels.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionModels~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Services/KeychainStore.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/KeychainStore.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/KeychainStore.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/KeychainStore.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/KeychainStore.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/KeychainStore.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/KeychainStore.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/KeychainStore.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/KeychainStore~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Services/MagicClean.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/MagicClean.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/MagicClean.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/MagicClean.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/MagicClean.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/MagicClean.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/MagicClean.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/MagicClean.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/MagicClean~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Services/NotionClient.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionClient.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionClient.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionClient.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionClient.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionClient.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionClient.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionClient.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionClient~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Services/NotionMarkdown.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionMarkdown.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionMarkdown.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionMarkdown.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionMarkdown.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionMarkdown.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionMarkdown.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionMarkdown.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/NotionMarkdown~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Views/EditorScreen.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorScreen.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorScreen.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorScreen.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorScreen.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorScreen.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorScreen.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorScreen.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/EditorScreen~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Views/PageListView.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/PageListView.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/PageListView.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/PageListView.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/PageListView.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/PageListView.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/PageListView.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/PageListView.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/PageListView~partial.swiftmodule"
+  },
+  "/Users/s3nik/Desktop/notion-clean-writer-implementation/Sources/Views/TokenSetupView.swift" : {
+    "const-values" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/TokenSetupView.swiftconstvalues",
+    "dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/TokenSetupView.d",
+    "diagnostics" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/TokenSetupView.dia",
+    "index-unit-output-path" : "/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/TokenSetupView.o",
+    "llvm-bc" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/TokenSetupView.bc",
+    "object" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/TokenSetupView.o",
+    "swift-dependencies" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/TokenSetupView.swiftdeps",
+    "swiftmodule" : "/Users/s3nik/Desktop/notion-clean-writer-implementation/build/Build/Intermediates.noindex/NotionCleanWriter.build/Debug-iphoneos/NotionCleanWriter.build/Objects-normal/arm64/TokenSetupView~partial.swiftmodule"
+  }
+}
